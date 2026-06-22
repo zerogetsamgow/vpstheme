@@ -13,7 +13,7 @@
 #' @importFrom stringr str_to_lower
 
 scale_colour_dh = function(...,
-                           palette = c("primary","secondary","pinks","oranges","blues"),
+                           palette = c("primary","secondary","combined","pinks","oranges","blues"),
                            reverse = FALSE) {
 
   if(is.null(palette)) {palette = "primary"}
@@ -24,6 +24,7 @@ scale_colour_dh = function(...,
       stringr::str_to_lower(palette),
       "primary" = vpstheme::dh_colours$primary,
       "secondary" = vpstheme::dh_colours$secondary,
+      "combined" = vpstheme::dh_colours$combined,
       "pinks" = vpstheme::dh_colours$tints_pink,
       "oranges" = vpstheme::dh_colours$tints_oranges,
       "blues" = vpstheme::dh_colours$tints_blues
@@ -48,9 +49,9 @@ scale_colour_dh = function(...,
 #' @importFrom ggplot2 scale_fill_manual
 #' @importFrom stringr str_to_lower
 
-scale_fill_dh = function(...,
-                         palette = c("primary","secondary","pinks","oranges","blues"),
-                         reverse = FALSE) {
+scale_fill_dh =function(...,
+                        palette = c("primary","secondary","combined","pinks","oranges","blues"),
+                        reverse = FALSE) {
 
   if(is.null(palette)) {palette = "primary"}
   if(length(palette)>1) {palette = "primary"}
@@ -60,6 +61,7 @@ scale_fill_dh = function(...,
       stringr::str_to_lower(palette),
       "primary" = vpstheme::dh_colours$primary,
       "secondary" = vpstheme::dh_colours$secondary,
+      "combined" = vpstheme::dh_colours$combined,
       "pinks" = vpstheme::dh_colours$tints_pink,
       "oranges" = vpstheme::dh_colours$tints_oranges,
       "blues" = vpstheme::dh_colours$tints_blues

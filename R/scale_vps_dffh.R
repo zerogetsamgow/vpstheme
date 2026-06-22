@@ -13,7 +13,7 @@
 #' @importFrom stringr str_to_lower
 
 scale_colour_dffh =  function(...,
-                              palette = c("core","extended","support","teals","greens","blues","purples"),
+                              palette = c("core","support","combined","teals","greens","blues","purples"),
                               reverse = FALSE) {
 
   if(is.null(palette)) {palette = "core"}
@@ -23,8 +23,8 @@ scale_colour_dffh =  function(...,
     switch(
       stringr::str_to_lower(palette),
       "core" = vpstheme::dffh_colours$core,
-      "extended" = c(vpstheme::dffh_colours$core,vpstheme::dffh_colours$extended),
       "support" = c(vpstheme::dffh_colours$core,vpstheme::dffh_colours$support),
+      "combined" = c(vpstheme::dffh_colours$core,vpstheme::dffh_colours$combined),
       "teals" = vpstheme::dffh_colours$tints_teal,
       "greens" = vpstheme::dffh_colours$tints_green,
       "blues" = vpstheme::dffh_colours$tints_blue,
@@ -51,8 +51,8 @@ scale_colour_dffh =  function(...,
 #' @importFrom stringr str_to_lower
 
 scale_fill_dffh = function(...,
-                           palette = c("core","extended","support","teals","greens","blues","purples"),
-                           reverse = FALSE)  {
+                           palette = c("core","support","combined","teals","greens","blues","purples"),
+                           reverse = FALSE) {
 
   if(is.null(palette)) {palette = "core"}
   if(length(palette)>1) {palette = "core"}
@@ -61,8 +61,8 @@ scale_fill_dffh = function(...,
     switch(
       stringr::str_to_lower(palette),
       "core" = vpstheme::dffh_colours$core,
-      "extended" = c(vpstheme::dffh_colours$core,vpstheme::dffh_colours$extended),
       "support" = c(vpstheme::dffh_colours$core,vpstheme::dffh_colours$support),
+      "combined" = c(vpstheme::dffh_colours$core,vpstheme::dffh_colours$combined),
       "teals" = vpstheme::dffh_colours$tints_teal,
       "greens" = vpstheme::dffh_colours$tints_green,
       "blues" = vpstheme::dffh_colours$tints_blue,

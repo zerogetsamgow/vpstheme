@@ -6,7 +6,7 @@
 \usage{
 scale_fill_dffh(
   ...,
-  palette = c("core", "extended", "support", "teals", "greens", "blues", "purples"),
+  palette = c("core", "support", "combined", "teals", "greens", "blues", "purples"),
   reverse = FALSE
 )
 }

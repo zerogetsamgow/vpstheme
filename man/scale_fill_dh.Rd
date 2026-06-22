@@ -6,7 +6,7 @@
 \usage{
 scale_fill_dh(
   ...,
-  palette = c("primary", "secondary", "pinks", "oranges", "blues"),
+  palette = c("primary", "secondary", "combined", "pinks", "oranges", "blues"),
   reverse = FALSE
 )
 }
