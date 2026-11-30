@@ -394,6 +394,7 @@ scales::show_col(unlist(djcs_colours[1:2]), ncol = 6)
 scales::show_col(unlist(djcs_colours[5:8]), ncol = 4)
 
 ```
+-   [Department of Jobs Skills Industry and Regions](https://www.djsir.vic.gov.au/) - `djsir_colours` is based on the departments brand guidelines, with a `primary` and `secondary` colour and `tints` for a range of colours.
 
 ```{r djsir_colours, out.height="400px", out.width="700px"}
 scales::show_col(unlist(djsir_colours[1:2]), ncol = 7)

@@ -7,7 +7,7 @@
 
 This package is in development.
 
-Version 2.13.0 includes usable palettes and themes for the:
+Version 3.0.0 includes usable palettes and themes for the:
 
 - Department of Health,
 - Department of Families, Fairness and Housing
@@ -157,7 +157,11 @@ scales::show_col(unlist(djcs_colours[1:2]), ncol = 6)
 scales::show_col(unlist(djcs_colours[5:8]), ncol = 4)
 ```
 
-<img src="man/figures/README-djcs_colours-2.png" alt="" width="700px" height="400px" />
+<img src="man/figures/README-djcs_colours-2.png" alt="" width="700px" height="400px" /> -
+[Department of Jobs Skills Industry and
+Regions](https://www.djsir.vic.gov.au/) - `djsir_colours` is based on
+the departments brand guidelines, with a `primary` and `secondary`
+colour and `tints` for a range of colours.
 
 ``` r
 scales::show_col(unlist(djsir_colours[1:2]), ncol = 7)
