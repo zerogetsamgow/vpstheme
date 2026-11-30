@@ -6,7 +6,7 @@
 \title{Brand Victoria chartreuse}
 \format{
 ## `bv.chartreuse`
-An object of class `colour` with hex value `#cedc00`.
+An object of class `colour` with hex value `#f3e500`.
 }
 \source{
 <https://www.vic.gov.au/brand-victoria-guidelines>
@@ -15,7 +15,7 @@ An object of class `colour` with hex value `#cedc00`.
 bv.chartreuse
 }
 \description{
-The secondc olour in the fifth secondary colour group
+The third colour in the fifth secondary colour group
 in the Brand Victoria colour palette.
 }
 \examples{

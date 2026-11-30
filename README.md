@@ -7,12 +7,17 @@
 
 This package is in development.
 
-Version 2.8.0 includes useable palettes and themes for the Department of
-Health, the Department of Families, Fairness and Housing and the
-Department of Justice and Community Safety as well as a range of helper
-functions, these palettes and themes require refinement.
+Version 2.13.0 includes usable palettes and themes for the:
 
-In its current form, the package is useable and provides example code to
+- Department of Health,
+- Department of Families, Fairness and Housing
+- Department of Justice and Community Safety
+- Department of Jobs, Skills, Industry and Regions
+
+as well as a range of helper functions, these palettes and themes
+require refinement.
+
+In its current form, the package is usable and provides example code to
 enable others to extend `theme_vps_foundation()` and adapt
 `scale_*_dh()` for other departments.
 
@@ -114,7 +119,7 @@ palettes for:
   colour.
 
 ``` r
-scales::show_col(unlist(dh_colours), ncol = 4)
+scales::show_col(unlist(dh_colours[c(1:2,4:6)]), ncol = 4)
 ```
 
 <img src="man/figures/README-dh_colours-1.png" alt="" width="700px" height="400px" />
@@ -131,7 +136,7 @@ scales::show_col(unlist(dffh_colours[1:3]), ncol = 4)
 <img src="man/figures/README-dffh_colours-1.png" alt="" width="700px" height="400px" />
 
 ``` r
-scales::show_col(unlist(dffh_colours[4:7]), ncol = 4)
+scales::show_col(unlist(dffh_colours[5:8]), ncol = 4)
 ```
 
 <img src="man/figures/README-dffh_tints-1.png" alt="" width="700px" height="400px" />
@@ -142,16 +147,30 @@ scales::show_col(unlist(dffh_colours[4:7]), ncol = 4)
   template and `tints` for each primary colour.
 
 ``` r
-scales::show_col(unlist(djcs_colours[1]), ncol = 3)
-```
-
-<img src="man/figures/README-djcs_tints-1.png" alt="" width="700px" height="400px" />
-
-``` r
-scales::show_col(unlist(djcs_colours[2:4]), ncol = 4)
+scales::show_col(unlist(djcs_colours[1:2]), ncol = 6)
 ```
 
 <img src="man/figures/README-djcs_colours-1.png" alt="" width="700px" height="400px" />
+
+``` r
+
+scales::show_col(unlist(djcs_colours[5:8]), ncol = 4)
+```
+
+<img src="man/figures/README-djcs_colours-2.png" alt="" width="700px" height="400px" />
+
+``` r
+scales::show_col(unlist(djsir_colours[1:2]), ncol = 7)
+```
+
+<img src="man/figures/README-djsir_colours-1.png" alt="" width="700px" height="400px" />
+
+``` r
+
+scales::show_col(unlist(djsir_colours[3:8]), ncol = 4)
+```
+
+<img src="man/figures/README-djsir_colours-2.png" alt="" width="700px" height="400px" />
 
 ### Themes
 

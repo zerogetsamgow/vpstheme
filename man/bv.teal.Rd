@@ -6,7 +6,7 @@
 \title{Brand Victoria teal}
 \format{
 ## `bv.teal`
-An object of class `colour` with hex value `#00b2a9`.
+An object of class `colour` with hex value `#009ca6`.
 }
 \source{
 <https://www.vic.gov.au/brand-victoria-guidelines>
@@ -15,10 +15,7 @@ An object of class `colour` with hex value `#00b2a9`.
 bv.teal
 }
 \description{
-One of ten primary colours in the Brand Victoria colour palette.
-}
-\details{
-The second colour in the third secondary colour group
+The first colour in the third secondary colour group
 in the Brand Victoria colour palette.
 }
 \examples{

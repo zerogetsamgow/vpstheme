@@ -19,9 +19,16 @@ knitr::opts_chunk$set(
 
 This package is in development.
 
-Version `r packageVersion("vpstheme")` includes useable palettes and themes for the Department of Health, the Department of Families, Fairness and Housing and the Department of Justice and Community Safety as well as a range of helper functions, these palettes and themes require refinement.
+Version `r packageVersion("vpstheme")` includes usable palettes and themes for the:
 
-In its current form, the package is useable and provides example code to enable others to extend `theme_vps_foundation()` and adapt `scale_*_dh()` for other departments.
+-   Department of Health,
+-   Department of Families, Fairness and Housing
+-   Department of Justice and Community Safety
+-   Department of Jobs, Skills, Industry and Regions
+
+as well as a range of helper functions, these palettes and themes require refinement.
+
+In its current form, the package is usable and provides example code to enable others to extend `theme_vps_foundation()` and adapt `scale_*_dh()` for other departments.
 
 <!-- badges: start -->
 
@@ -84,7 +91,7 @@ bv.primary.table =
         position = 6L
       ),
       tibble::tibble(
-        name = "bv.amber",
+        name = "bv.orange",
         hex = "#ff9e1b",
         group = 2L,
         position = 1L),
@@ -186,13 +193,13 @@ bv.table =
         position = 3L
       ),
       tibble::tibble(
-        name = "bv.cyan",
+        name = "bv.teal",
         hex = "#009ca6",
         group = 3L,
         position = 1L
       ),
       tibble::tibble(
-        name = "bv.teal",
+        name = "bv.cyan",
         hex = "#00B2A9",
         group = 3L,
         position = 2L
@@ -204,7 +211,7 @@ bv.table =
         position = 3L
       ),
       tibble::tibble(
-        name = "bv.forest",
+        name = "bv.emerald",
         hex = "#00573f",
         group = 4L,
         position = 1L
@@ -222,17 +229,17 @@ bv.table =
         position = 3L
       ),
      tibble::tibble(
-        name = "bv.lime",
+        name = "bv.green",
         hex = "#78BE20",
         group = 5L,
         position = 1L),
       tibble::tibble(
-        name = "bv.chartreuse",
+        name = "bv.lime",
         hex = "#cedc00",
         group = 5L,
         position = 2L),
       tibble::tibble(
-        name = "bv.canary",
+        name = "bv.chartreuse",
         hex = "#f3e500",
         group = 5L,
         position = 3L),
@@ -252,7 +259,7 @@ bv.table =
         group = 6L,
         position = 3L),
      tibble::tibble(
-       name = "bv.orange",
+       name = "bv.burnt",
        hex = "#E35205",
        group = 7L,
        position = 1L),
@@ -262,7 +269,7 @@ bv.table =
        group = 7L,
        position = 2L),
      tibble::tibble(
-        name = "bv.amber",
+        name = "bv.orange",
         hex = "#ff9e1b",
         group = 7L,
         position = 3L),
@@ -362,7 +369,7 @@ In place of VIC font, **vpstheme** uses [Rubik](https://fonts.google.com/specime
 -   [Department of Health](https://www.health.vic.gov.au/) - `dh_colours` is based on the departments standard templates, with a `primary` and `secondary` colour for each template and `tints` for each primary colour.
 
 ```{r dh_colours, out.height="400px", out.width="700px"}
-scales::show_col(unlist(dh_colours), ncol = 4)
+scales::show_col(unlist(dh_colours[c(1:2,4:6)]), ncol = 4)
 
 ```
 
@@ -374,18 +381,24 @@ scales::show_col(unlist(dffh_colours[1:3]), ncol = 4)
 ```
 
 ```{r dffh_tints, out.height="400px", out.width="700px"}
-scales::show_col(unlist(dffh_colours[4:7]), ncol = 4)
+scales::show_col(unlist(dffh_colours[5:8]), ncol = 4)
 
 ```
 
 -   [Department of Justice and Community Safety](https://www.justics.vic.gov.au/) - `djcs_colours` is based on the departments standard templates, with a `primary` colour for each template and `tints` for each primary colour.
 
-```{r djcs_tints, out.height="400px", out.width="700px"}
-scales::show_col(unlist(djcs_colours[1]), ncol = 3)
+
+```{r djcs_colours, out.height="400px", out.width="700px"}
+scales::show_col(unlist(djcs_colours[1:2]), ncol = 6)
+
+scales::show_col(unlist(djcs_colours[5:8]), ncol = 4)
 
 ```
-```{r djcs_colours, out.height="400px", out.width="700px"}
-scales::show_col(unlist(djcs_colours[2:4]), ncol = 4)
+
+```{r djsir_colours, out.height="400px", out.width="700px"}
+scales::show_col(unlist(djsir_colours[1:2]), ncol = 7)
+
+scales::show_col(unlist(djsir_colours[3:8]), ncol = 4)
 
 ```
 
@@ -518,7 +531,6 @@ ggplot2::ggplot(
  # Add scale_fill_djcs and specify the navys palette
   scale_fill_djcs(palette = "navys", name = NULL)  
 ```
-
 
 The themes at present largely only differ in the background colours that can be specified.
 

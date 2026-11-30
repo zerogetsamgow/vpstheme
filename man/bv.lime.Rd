@@ -6,7 +6,7 @@
 \title{Brand Victoria lime}
 \format{
 ## `bv.lime`
-An object of class `colour` with hex value `#78BE20`.
+An object of class `colour` with hex value `#cedc00`.
 }
 \source{
 <https://www.vic.gov.au/brand-victoria-guidelines>
@@ -15,7 +15,7 @@ An object of class `colour` with hex value `#78BE20`.
 bv.lime
 }
 \description{
-The first colour in the fifth secondary colour group
+The second colour in the fifth secondary colour group
 in the Brand Victoria colour palette.
 }
 \examples{

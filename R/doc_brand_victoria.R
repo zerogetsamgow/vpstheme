@@ -101,33 +101,33 @@
 #' barplot(c(2,5,3), col=rep(bv.sky,3))
 "bv.sky"
 
-#' Brand Victoria teal
+#' Brand Victoria cyan
 #'
 #' One of ten primary colours in the Brand Victoria colour palette.
 #'
 #' The second colour in the third secondary colour group
 #' in the Brand Victoria colour palette.
 #'
-#' @format ## `bv.teal`
-#' An object of class `colour` with hex value `#00b2a9`.
-#'
-#' @source <https://www.vic.gov.au/brand-victoria-guidelines>
-#' @examples
-#' barplot(c(2,5,3), col=rep(bv.teal,3))
-"bv.teal"
-
-#' Brand Victoria cyan
-#'
-#' The first colour in the third secondary colour group
-#' in the Brand Victoria colour palette.
-#'
 #' @format ## `bv.cyan`
-#' An object of class `colour` with hex value `#009ca6`.
+#' An object of class `colour` with hex value `#00b2a9`.
 #'
 #' @source <https://www.vic.gov.au/brand-victoria-guidelines>
 #' @examples
 #' barplot(c(2,5,3), col=rep(bv.cyan,3))
 "bv.cyan"
+
+#' Brand Victoria teal
+#'
+#' The first colour in the third secondary colour group
+#' in the Brand Victoria colour palette.
+#'
+#' @format ## `bv.teal`
+#' An object of class `colour` with hex value `#009ca6`.
+#'
+#' @source <https://www.vic.gov.au/brand-victoria-guidelines>
+#' @examples
+#' barplot(c(2,5,3), col=rep(bv.teal,3))
+"bv.teal"
 
 #' Brand Victoria crystal
 #'
@@ -142,18 +142,18 @@
 #' barplot(c(2,5,3), col=rep(bv.crystal,3))
 "bv.crystal"
 
-#' Brand Victoria forest
+#' Brand Victoria emerald
 #'
 #' The first colour in the fourth secondary colour group
 #' in the Brand Victoria colour palette.
 #'
-#' @format ## `bv.forest`
+#' @format ## `bv.emerald`
 #' An object of class `colour` with hex value `#00573F`.
 #'
 #' @source <https://www.vic.gov.au/brand-victoria-guidelines>
 #' @examples
-#' barplot(c(2,5,3), col=rep(bv.forest,3))
-"bv.forest"
+#' barplot(c(2,5,3), col=rep(bv.emerald,3))
+"bv.emerald"
 
 #' Brand Victoria jade
 #'
@@ -181,13 +181,26 @@
 #' barplot(c(2,5,3), col=rep(bv.mint,3))
 "bv.mint"
 
-#' Brand Victoria lime
+#' Brand Victoria green
 #'
 #' The first colour in the fifth secondary colour group
 #' in the Brand Victoria colour palette.
 #'
-#' @format ## `bv.lime`
+#' @format ## `bv.green`
 #' An object of class `colour` with hex value `#78BE20`.
+#'
+#' @source <https://www.vic.gov.au/brand-victoria-guidelines>
+#' @examples
+#' barplot(c(2,5,3), col=rep(bv.green,3))
+"bv.green"
+
+#' Brand Victoria lime
+#'
+#' The second colour in the fifth secondary colour group
+#' in the Brand Victoria colour palette.
+#'
+#' @format ## `bv.lime`
+#' An object of class `colour` with hex value `#cedc00`.
 #'
 #' @source <https://www.vic.gov.au/brand-victoria-guidelines>
 #' @examples
@@ -196,29 +209,16 @@
 
 #' Brand Victoria chartreuse
 #'
-#' The secondc olour in the fifth secondary colour group
+#' The third colour in the fifth secondary colour group
 #' in the Brand Victoria colour palette.
 #'
 #' @format ## `bv.chartreuse`
-#' An object of class `colour` with hex value `#cedc00`.
+#' An object of class `colour` with hex value `#f3e500`.
 #'
 #' @source <https://www.vic.gov.au/brand-victoria-guidelines>
 #' @examples
 #' barplot(c(2,5,3), col=rep(bv.chartreuse,3))
 "bv.chartreuse"
-
-#' Brand Victoria canary
-#'
-#' The secondc olour in the fifth secondary colour group
-#' in the Brand Victoria colour palette.
-#'
-#' @format ## `bv.canary`
-#' An object of class `colour` with hex value `#f3e500`.
-#'
-#' @source <https://www.vic.gov.au/brand-victoria-guidelines>
-#' @examples
-#' barplot(c(2,5,3), col=rep(bv.canary,3))
-"bv.canary"
 
 #' Brand Victoria sunshine
 #'
@@ -259,18 +259,18 @@
 #' barplot(c(2,5,3), col=rep(bv.yellow,3))
 "bv.yellow"
 
-#' Brand Victoria orange
+#' Brand Victoria burnt
 #'
 #' The first colour in the seventh secondary colour group
 #' in the Brand Victoria colour palette.
 #'
-#' @format ## `bv.orange`
+#' @format ## `bv.burnt`
 #' An object of class `colour` with hex value `#E35205`.
 #'
 #' @source <https://www.vic.gov.au/brand-victoria-guidelines>
 #' @examples
-#' barplot(c(2,5,3), col=rep(bv.orange,3))
-"bv.orange"
+#' barplot(c(2,5,3), col=rep(bv.burnt,3))
+"bv.burnt"
 
 #' Brand Victoria fire
 #'
@@ -287,20 +287,20 @@
 #' barplot(c(2,5,3), col=rep(bv.fire,3))
 "bv.fire"
 
-#' Brand Victoria amber
+#' Brand Victoria orange
 #'
 #' One of ten primary colours in the Brand Victoria colour palette.
 #'
 #' The third colour in the seventh secondary colour group
 #' in the Brand Victoria colour palette.
 #'
-#' @format ## `bv.amber`
+#' @format ## `bv.orange`
 #' An object of class `colour` with hex value `#0072ce`.
 #'
 #' @source <https://www.vic.gov.au/brand-victoria-guidelines>
 #' @examples
-#' barplot(c(2,5,3), col=rep(bv.amber,3))
-"bv.amber"
+#' barplot(c(2,5,3), col=rep(bv.orange,3))
+"bv.orange"
 
 #' Brand Victoria maroon
 #'
@@ -330,7 +330,6 @@
 #' barplot(c(2,5,3), col=rep(bv.red,3))
 "bv.red"
 
-
 #' Brand Victoria rose
 #'
 #' The third colour in the eigth secondary colour group
@@ -358,7 +357,6 @@
 #' barplot(c(2,5,3), col=rep(bv.violet,3))
 "bv.violet"
 
-
 #' Brand Victoria plum
 #'
 #' The second colour in the ninth secondary colour group
@@ -371,7 +369,6 @@
 #' @examples
 #' barplot(c(2,5,3), col=rep(bv.plum,3))
 "bv.plum"
-
 
 #' Brand Victoria purple
 #'
@@ -387,7 +384,6 @@
 #' @examples
 #' barplot(c(2,5,3), col=rep(bv.purple,3))
 "bv.purple"
-
 
 #' Brand Victoria pink
 #'
@@ -427,7 +423,6 @@
 #' @examples
 #' barplot(c(2,5,3), col=rep(bv.musk,3))
 "bv.musk"
-
 
 #' Brand Victoria black
 #'
@@ -477,4 +472,40 @@
 #' barplot(c(2,5,3), col=rep(bv.white,3))
 "bv.white"
 
+#' Brand Victoria dark
+#'
+#' Colour used by DJSIR in their departmental pallette.
+#'
+#' @format ## `bv.dark`
+#' An object of class `colour` with hex value `#13345E`.
+#'
+#' @source <https://www.vic.gov.au/brand-victoria-guidelines>
+#' @examples
+#' barplot(c(2,5,3), col=rep(bv.dark,3))
+"bv.dark"
+
+#' Brand Victoria forest
+#'
+#' Colour used by DJSIR in their departmental pallette.
+#'
+#' @format ## `bv.forest`
+#' An object of class `colour` with hex value `#69972C`.
+#'
+#' @source <https://www.vic.gov.au/brand-victoria-guidelines>
+#' @examples
+#' barplot(c(2,5,3), col=rep(bv.forest,3))
+"bv.forest"
+
+
+#' Brand Victoria slate
+#'
+#' Colour used by DJSIR in their departmental pallette.
+#'
+#' @format ## `bv.slate`
+#' An object of class `colour` with hex value `#343641`.
+#'
+#' @source <https://www.vic.gov.au/brand-victoria-guidelines>
+#' @examples
+#' barplot(c(2,5,3), col=rep(bv.slate,3))
+"bv.slate"
 

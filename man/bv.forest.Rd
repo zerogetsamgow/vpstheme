@@ -6,7 +6,7 @@
 \title{Brand Victoria forest}
 \format{
 ## `bv.forest`
-An object of class `colour` with hex value `#00573F`.
+An object of class `colour` with hex value `#69972C`.
 }
 \source{
 <https://www.vic.gov.au/brand-victoria-guidelines>
@@ -15,8 +15,7 @@ An object of class `colour` with hex value `#00573F`.
 bv.forest
 }
 \description{
-The first colour in the fourth secondary colour group
-in the Brand Victoria colour palette.
+Colour used by DJSIR in their departmental pallette.
 }
 \examples{
 barplot(c(2,5,3), col=rep(bv.forest,3))

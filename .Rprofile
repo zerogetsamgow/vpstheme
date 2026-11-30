@@ -1,4 +1,4 @@
-source("renv/activate.R")
+# source("renv/activate.R")
 local({
 
   # Add local library to .libPaths

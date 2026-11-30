@@ -6,7 +6,7 @@
 \title{Brand Victoria cyan}
 \format{
 ## `bv.cyan`
-An object of class `colour` with hex value `#009ca6`.
+An object of class `colour` with hex value `#00b2a9`.
 }
 \source{
 <https://www.vic.gov.au/brand-victoria-guidelines>
@@ -15,7 +15,10 @@ An object of class `colour` with hex value `#009ca6`.
 bv.cyan
 }
 \description{
-The first colour in the third secondary colour group
+One of ten primary colours in the Brand Victoria colour palette.
+}
+\details{
+The second colour in the third secondary colour group
 in the Brand Victoria colour palette.
 }
 \examples{

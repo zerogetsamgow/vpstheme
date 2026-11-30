@@ -6,7 +6,7 @@
 \title{Brand Victoria orange}
 \format{
 ## `bv.orange`
-An object of class `colour` with hex value `#E35205`.
+An object of class `colour` with hex value `#0072ce`.
 }
 \source{
 <https://www.vic.gov.au/brand-victoria-guidelines>
@@ -15,7 +15,10 @@ An object of class `colour` with hex value `#E35205`.
 bv.orange
 }
 \description{
-The first colour in the seventh secondary colour group
+One of ten primary colours in the Brand Victoria colour palette.
+}
+\details{
+The third colour in the seventh secondary colour group
 in the Brand Victoria colour palette.
 }
 \examples{
