@@ -327,7 +327,25 @@ ggplot2::ggplot(
   theme_vps_dh("pink")
 ```
 
+<img src="man/figures/README-theme_vps_dh_pink-1.png" alt="" width="700px" height="400px" />
+
+``` r
+last_plot() +  theme_vps_djsir("lime")
+```
+
+<img src="man/figures/README-theme_vps_djsir_lime-1.png" alt="" width="700px" height="400px" />
+
+``` r
+last_plot() +  theme_vps_dffh("teal")
+```
+
 <img src="man/figures/README-theme_vps_dffh_teal-1.png" alt="" width="700px" height="400px" />
+
+``` r
+last_plot() +  theme_vps_djcs("navy")
+```
+
+<img src="man/figures/README-theme_vps_djcs_navy-1.png" alt="" width="700px" height="400px" />
 
 ### `theme_foundation`
 

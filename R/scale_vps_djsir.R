@@ -1,7 +1,7 @@
 #' Department of Jobs Skills Industry and regions scale function
 #'
 #' This function is a wrapper around \code{\link[ggplot2]{scale_colour_manual}()} that supplies a
-#' palette  \code{\link[vpstheme]{djsie_colours}()} to create a discrete colour scale.
+#' palette  \code{\link[vpstheme]{djsir_colours}()} to create a discrete colour scale.
 #'
 #'
 #' @family vpstheme

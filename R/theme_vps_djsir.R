@@ -41,19 +41,19 @@ theme_vps_djsir <-
     .text_colour =
       dplyr::if_else(
         base_colour %in% c("white","teal","lime"),
-        vpstheme::bv.charcoal,
+        vpstheme::bv.slate,
         vpstheme::bv.smoke
       )
     .axis_text_colour =
       dplyr::if_else(
         base_colour %in% c("white","teal","lime"),
-        colorspace::lighten(vpstheme::bv.charcoal,.25),
+        colorspace::lighten(vpstheme::bv.slate,.25),
         vpstheme::bv.smoke
       )
     .line_colour =
       dplyr::if_else(
         base_colour %in% c("white","teal","lime"),
-        vpstheme::bv.charcoal,
+        vpstheme::bv.slate,
         vpstheme::bv.smoke
       )
 

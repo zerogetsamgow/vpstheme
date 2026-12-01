@@ -543,7 +543,7 @@ The themes at present largely only differ in the background colours that can be 
 
 For example:
 
-```{r theme_vps_dffh_teal, out.height="400px", out.width="700px"}
+```{r theme_vps_dh_pink, out.height="400px", out.width="700px"}
 ggplot2::ggplot(
   data = airport_flights, 
   ggplot2::aes(
@@ -573,6 +573,19 @@ ggplot2::ggplot(
     limits = c(0,50e6)) +
   ggplot2::labs(title="Flights at major international airports")+
   theme_vps_dh("pink")
+```
+
+```{r theme_vps_djsir_lime, out.height="400px", out.width="700px"}
+last_plot() +  theme_vps_djsir("lime")
+```
+
+```{r theme_vps_dffh_teal, out.height="400px", out.width="700px"}
+last_plot() +  theme_vps_dffh("teal")
+```
+
+
+```{r theme_vps_djcs_navy, out.height="400px", out.width="700px"}
+last_plot() +  theme_vps_djcs("navy")
 ```
 
 ### `theme_foundation`
