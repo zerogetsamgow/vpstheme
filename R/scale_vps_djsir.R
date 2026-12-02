@@ -37,7 +37,6 @@ scale_colour_djsir = function(...,
 }
 
 
-
 #' Department of Jobs Skills Industry and regions fill function
 #'
 #' This function is a wrapper around \code{\link[ggplot2]{scale_fill_manual}()} that supplies a
