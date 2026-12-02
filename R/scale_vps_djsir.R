@@ -12,7 +12,7 @@
 #' @importFrom ggplot2 scale_colour_manual
 #' @importFrom stringr str_to_lower
 
-scale_colour_djcs = function(...,
+scale_colour_djsir = function(...,
                              palette = c("primary","secondary","teals","greens","limes","greys"),
                              reverse = FALSE) {
 
@@ -22,13 +22,13 @@ scale_colour_djcs = function(...,
   .palette =
     switch(
       stringr::str_to_lower(palette),
-      "primary" = vpstheme::djcs_colours$primary,
+      "primary" = vpstheme::djsir_colours$primary,
       "secondary"= vpstheme::djsir_colours$secondary,
-      "blues" = vpstheme::djcs_colours$tints_blue,
-      "teals" = vpstheme::djcs_colours$tints_teal,
-      "greens" = vpstheme::djcs_colours$tints_green,
-      "limes" = vpstheme::djcs_colours$tints_lime,
-      "greys" = vpstheme::djcs_colours$tints_slate,
+      "blues" = vpstheme::djsir_colours$tints_blue,
+      "teals" = vpstheme::dj_colours$tints_teal,
+      "greens" = vpstheme::djsir_colours$tints_green,
+      "limes" = vpstheme::djsir_colours$tints_lime,
+      "greys" = vpstheme::djsir_colours$tints_slate,
       )
   # Reverse to get correct order when applied to factored data
   if(reverse) {.palette = rev(.palette)}
@@ -62,13 +62,13 @@ scale_fill_djsir = function(...,
   .palette =
     switch(
       stringr::str_to_lower(palette),
-      "primary" = vpstheme::djcs_colours$primary,
+      "primary" = vpstheme::djsir_colours$primary,
       "secondary"= vpstheme::djsir_colours$secondary,
-      "blues" = vpstheme::djcs_colours$tints_blue,
-      "teals" = vpstheme::djcs_colours$tints_teal,
-      "greens" = vpstheme::djcs_colours$tints_green,
-      "limes" = vpstheme::djcs_colours$tints_lime,
-      "greys" = vpstheme::djcs_colours$tints_slate,
+      "blues" = vpstheme::djsir_colours$tints_blue,
+      "teals" = vpstheme::djsir_colours$tints_teal,
+      "greens" = vpstheme::djsir_colours$tints_green,
+      "limes" = vpstheme::djsir_colours$tints_lime,
+      "greys" = vpstheme::djsir_colours$tints_slate,
     )
   # Reverse to get correct order when applied to factored data
   if(reverse) {.palette = rev(.palette)}

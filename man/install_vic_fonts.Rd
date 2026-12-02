@@ -24,6 +24,7 @@ Other vpstheme:
 \code{\link{scale_colour_dh_line}()},
 \code{\link{scale_colour_djcs}()},
 \code{\link{scale_colour_djcs_line}()},
+\code{\link{scale_colour_djsir}()},
 \code{\link{scale_colour_djsir_line}()},
 \code{\link{scale_fill_dffh}()},
 \code{\link{scale_fill_dh}()},
